@@ -495,3 +495,216 @@ body {
 }
 
 
+
+/* TABLETS */
+@media (max-width: 1024px) {
+
+    .nav {
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 80px 5%;
+    }
+
+    .nosotros-section,
+    #Services {
+        padding: 60px 5%;
+    }
+
+    .services-content {
+        gap: 30px;
+    }
+
+    .faq-content {
+        gap: 30px;
+        padding: 40px 5%;
+    }
+
+    .card {
+        flex: 0 0 320px;
+    }
+
+    .carousel {
+        padding: 40px 10px;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    .nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* HERO */
+    .hero {
+        padding: 60px 6%;
+        text-align: center;
+    }
+
+    .hero-content {
+        align-items: center;
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: clamp(2rem, 8vw, 3rem);
+    }
+
+    .email-form {
+        width: 100%;
+    }
+
+    .input-hero {
+        width: 100%;
+    }
+
+    /* TITULOS */
+    .titles {
+        margin-left: 6%;
+    }
+
+    /* NOSOTROS */
+    .nosotros-section {
+        flex-direction: column;
+        padding: 40px 6%;
+        text-align: center;
+    }
+
+    .content-nosotros {
+        align-items: center;
+        text-align: center;
+        width: 100%;
+    }
+
+    .img-nosotros {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    /* SERVICIOS */
+    #Services {
+        padding: 40px 6%;
+    }
+
+    .services-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 35px;
+    }
+
+    .services-text {
+        text-align: center;
+        align-items: center;
+    }
+
+    .services-list {
+        width: 100%;
+    }
+
+    /* FAQ */
+    .faq-content {
+        flex-direction: column;
+        padding: 40px 6%;
+        gap: 40px;
+    }
+
+    .faq-items,
+    .form-faq {
+        width: 100%;
+    }
+
+    /* TESTIMONIOS */
+    .carousel-header {
+        padding: 30px 6%;
+        gap: 20px;
+    }
+
+    .carrousel-p {
+        font-size: 1.2rem;
+    }
+
+    .carousel {
+        padding: 20px 10px;
+        margin: 0;
+        justify-content: flex-start;
+    }
+
+    .group {
+        justify-content: flex-start;
+    }
+
+    .card {
+        flex: 0 0 85vw;
+        padding: 25px;
+    }
+
+    /* FOOTER */
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 30px 6%;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+
+
+@media (max-width: 480px) {
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .card {
+        flex: 0 0 90vw;
+        padding: 20px;
+    }
+
+    .carousel-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .carousel-controls {
+        align-self: flex-end;
+    }
+
+    .footer p {
+        font-size: 12px;
+    }
+}
+
+
